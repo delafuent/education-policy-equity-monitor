@@ -18,3 +18,6 @@ An independent portfolio project by Renata De La Fuente exploring education outc
 The standalone HTML, CSS and JavaScript dashboard in `docs/index.html` embeds the processed data and requires no server or API credentials. Open it locally or use GitHub Pages.
 
 Developed with AI-assisted coding and data preparation. This is an independent demonstration, not an official OECD product.
+
+## Reproduction
+Run `python reproduce_dashboard.py` from a cloned repository (Python 3, standard library only). It exports the published PISA and reform records as CSV and JSON and rebuilds the standalone dashboard in `reproduction/index.html`. Optionally pass `--pisa-csv path/to/pisa_trends.csv` to repeat the PISA filtering and field selection from the harmonised source CSV. This is a post-publication reconstruction, not the original preprocessing script. The WERD extraction and original keyword classification rules are not reproduced; the published reform labels are retained. Full raw-source reproducibility is therefore not yet established. The reconstruction script has not been independently execution-tested.
