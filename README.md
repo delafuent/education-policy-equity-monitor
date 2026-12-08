@@ -1,27 +1,20 @@
 # Education Policy & Equity Monitor
 
-Independent research prototype by Renata De La Fuente, developed with AI assistance.
+An independent portfolio project by Renata De La Fuente exploring education outcomes, equity and documented policy reforms across OECD countries.
 
-**Research question:** How can analysts connect documented education reforms with changes in learning outcomes without confusing association with impact?
+**[Open the interactive dashboard](https://delafuent.github.io/education-policy-equity-monitor/)**
 
-## Status: early prototype
-The intended scope is all 38 OECD members, 2015–2025. Currently the repository contains a four-observation illustrative seed, a draft extraction script and an interactive Streamlit dashboard. The extraction has not been executed or validated against live sources. Full country coverage, 2025 outcomes, policy inventories and equity measures are not yet available. Seed values require source verification before research use.
+## Scope
+- 38 OECD member countries; PISA cycles 2015–2025, using the supplied harmonised dataset.
+- 544 documented WERD reforms, 2015–2021.
+- Interactive performance and equity indicators, country comparisons and searchable policy explorer.
 
-## Run
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-# Experimental data extraction:
-python extract.py
-```
+## Sources and interpretation
+- OECD Programme for International Student Assessment (PISA), harmonised by [Mathematical Musings](https://mathematicalmusings.org/pisa-2025/data.html). Original OECD source terms apply; figures have not been independently reconciled against official tables.
+- World Education Reform Database v3, Bromley et al. (2024), [Harvard Dataverse](https://doi.org/10.7910/DVN/C0TWXM).
+- Reform categories are exploratory keyword-based labels, not manually validated. Absence of a record does not imply absence of reform. WERD coverage ends in 2021 in this release. Descriptive comparisons do not establish causal effects.
 
-## Sources and approach
-- [OECD PISA](https://www.oecd.org/en/about/programmes/pisa.html): mathematics, reading and science outcomes.
-- [OECD Education Policy Outlook](https://www.oecd.org/en/about/programmes/education-policy-outlook.html): documented reforms.
-- [Preliminary policy brief](policy-brief.md).
+## Implementation
+The standalone HTML, CSS and JavaScript dashboard in `docs/index.html` embeds the processed data and requires no server or API credentials. Open it locally or use GitHub Pages.
 
-The proposed workflow extracts tables, harmonises country names, audits missing observations and links policy records to country trends. Future AI-assisted policy coding should retain source passages and undergo human validation.
-
-Policy reporting is selective, not a census. Announcement dates do not establish implementation or exposure. PISA measures enrolled 15-year-olds, not all children. Rounded means are descriptive; significance requires standard errors and survey design. No causal inference is attempted. Bolivia motivates the measurement question but is not assigned invented comparable outcomes.
-
-This is an independent project, not an OECD product.
+Developed with AI-assisted coding and data preparation. This is an independent demonstration, not an official OECD product.
